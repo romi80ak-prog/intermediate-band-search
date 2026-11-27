@@ -1,0 +1,5 @@
+mp-api>=0.39
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+tqdm>=4.65

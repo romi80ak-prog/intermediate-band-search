@@ -1,0 +1,22 @@
+# secrets
+.env
+*.key
+
+# outputs
+*.csv
+!data/*.csv
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
