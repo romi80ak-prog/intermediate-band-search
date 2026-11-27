@@ -24,7 +24,7 @@ Such materials are interesting for intermediate-band solar cells and for band-st
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/intermediate-band-screening.git
+git clone https://github.com/romi80ak-prog/intermediate-band-search.git
 cd intermediate-band-screening
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
